@@ -2,8 +2,8 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>鲸落星海 · 远海夜航 | Mac 版下载</title>
-<meta name="description" content="划过神树的根系，潜入海底遗迹，用一声号角唤醒鲸群。下载《鲸落星海》Mac 版。">
+<title>鲸落星海 · 深海遗城 | Mac 版下载</title>
+<meta name="description" content="循着金光下潜，穿过沉船与鲸骨，用一声号角唤醒鲸群。下载《鲸落星海》Mac 版。">
 <style>
 *{box-sizing:border-box}
 :root{color-scheme:dark;--sand:#f8e2b3;--ink:#071723;--edge:clamp(24px,6vw,112px);--song:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif}
@@ -24,13 +24,13 @@ h1,h2{font-family:var(--song);font-weight:500}
 h1{font-size:clamp(65px,7.1vw,136px);line-height:1.28;letter-spacing:.11em;margin:14px 0 20px}
 .desc{font:clamp(17px,1.38vw,24px)/1.9 var(--song);letter-spacing:.09em;color:#f6f4e9;margin:0 0 42px}
 .btn{justify-content:center;gap:16px;color:#102332;background:linear-gradient(105deg,#f7d99d,#fff1d2);min-height:60px;width:254px;border-radius:5px;letter-spacing:.09em;font-size:18px;font-weight:600;text-shadow:none;box-shadow:0 5px 30px #00102047;transition:transform .2s}
-.downloads{display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px;margin:8px 0 0}.alt{display:inline-block;color:var(--sand);text-decoration:underline;text-underline-offset:5px;padding:4px 0;font-size:14px}.alt:hover{color:white}.notes .extras{margin:12px 0 0;font-size:14px}.extras a{color:var(--sand);text-underline-offset:4px}
+.downloads{display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px;margin:8px 0 0}.alt{display:inline-block;color:var(--sand);text-decoration:underline;text-underline-offset:5px;padding:4px 0;font-size:14px}.alt:hover{color:white}.downloads .alt{white-space:nowrap}.notes .extras{margin:12px 0 0;font-size:14px}.extras a{color:var(--sand);text-underline-offset:4px}
 .btn:hover{transform:translateY(-3px);background:#ffedc7}
 .meta{font-size:13px;color:#d0dbe2;margin:16px 0 0;letter-spacing:.025em}
 .bottom{padding-bottom:40px}
 .counter{font:15px Georgia;gap:12px;letter-spacing:.1em;color:var(--sand)}
 .line{height:1px;width:82px;background:#ffffff45}
-.line i{display:block;width:16.667%;height:100%;background:var(--sand);transition:width .4s}
+.line i{display:block;width:12.5%;height:100%;background:var(--sand);transition:width .4s}
 .counter small{font-size:13px;color:#c6d3d8}
 .ctrl{gap:12px}.caption{font:17px var(--song);letter-spacing:.16em;margin-right:14px}
 .ctrl button{display:grid;place-items:center;width:46px;height:46px;background:#06131a42;border:1px solid #fff8;border-radius:50%}
@@ -51,7 +51,7 @@ main{margin:auto var(--edge) 20px;padding-top:clamp(138px,calc(100svh - 580px),3
 .desc{font-size:16px;margin-bottom:28px;letter-spacing:.04em}
 .btn{min-height:54px;width:225px;font-size:16px}.meta{font-size:12px;margin-top:12px}
 .line{width:38px}.counter{gap:7px}.caption{font-size:14px;margin-right:1px}.ctrl{gap:8px}.ctrl button{width:38px;height:38px}
-.notes{padding-block:54px}ol{grid-template-columns:1fr;gap:0}li{padding-bottom:6px}h2{font-size:28px}}
+.downloads{column-gap:14px}.downloads .alt{font-size:13px}.notes{padding-block:54px}ol{grid-template-columns:1fr;gap:0}li{padding-bottom:6px}h2{font-size:28px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head>
 <body>
@@ -60,6 +60,8 @@ main{margin:auto var(--edge) 20px;padding-top:clamp(138px,calc(100svh - 580px),3
 <img class="scene" decoding="async" fetchpriority="low" src="compass.jpg" alt="夜港里，水手举起金色罗盘">
 <img class="scene" decoding="async" fetchpriority="low" src="voyage.jpg" alt="两只海豚跃出海面，身后拖着蓝色微光">
 <img class="scene" decoding="async" fetchpriority="low" src="bloom.jpg" alt="小船驶向开满繁花的海上巨树">
+<img class="scene" decoding="async" fetchpriority="low" src="wreck.jpg" alt="折断的桅杆与残帆垂在沉没的木船上方">
+<img class="scene" decoding="async" fetchpriority="low" src="whalefall.jpg" alt="幽蓝海床上的鲸骨间生长着发光的珊瑚">
 <img class="scene" decoding="async" fetchpriority="low" src="awakening.jpg" alt="三座石柱上，发光的海洋生物拖着金色光尾游向高处">
 <img class="scene" decoding="async" fetchpriority="low" src="orrery.jpg" alt="罗盘归位，金色星图在石盘上亮起">
 <div class="screen"></div>
@@ -68,12 +70,12 @@ main{margin:auto var(--edge) 20px;padding-top:clamp(138px,calc(100svh - 580px),3
 <main>
 <div class="en">WHERE WHALES BECOME STARS</div>
 <h1>鲸落星海</h1>
-<p class="desc">划过神树的根系，潜入海底遗迹，<br>用一声号角唤醒鲸群。</p>
-<a class="btn" href="whalefall-2.4-installer.zip" download="鲸落星海-2.4-安装器.zip"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M12 2V16M6 10L12 16L18 10M3 15V20Q3 21 5 21H19Q21 21 21 20V15"/></svg>下载 Mac 安装器</a>
-<p class="meta">macOS 14 及以上　·　Apple 芯片 / Intel<br>版本 2.4　·　安装器 2.5 MB　·　游戏 1.04 GB</p>
-<div class="downloads"><a class="alt" href="https://github.com/michaelPZPZ/jingluoxinghai/releases/download/v2.4/whalefall-2.4-universal.zip" rel="noreferrer">直接下载完整 ZIP 包</a></div>
+<p class="desc">循着金光下潜，穿过沉船与鲸骨，<br>用一声号角唤醒鲸群。</p>
+<a class="btn" href="whalefall-2.4.1-installer.zip" download="鲸落星海-2.4.1-安装器.zip"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M12 2V16M6 10L12 16L18 10M3 15V20Q3 21 5 21H19Q21 21 21 20V15"/></svg>下载 Mac 安装器</a>
+<p class="meta">macOS 14 及以上　·　Apple 芯片 / Intel<br>版本 2.4.1　·　安装器 2.5 MB　·　游戏 1.07 GB</p>
+<div class="downloads"><a class="alt" href="https://github.com/michaelPZPZ/jingluoxinghai/releases/download/v2.4.1/whalefall-2.4.1-universal.dmg" rel="noreferrer">完整镜像 · 815 MB</a><a class="alt" href="https://github.com/michaelPZPZ/jingluoxinghai/releases/download/v2.4.1/whalefall-2.4.1-universal.zip" rel="noreferrer">完整 ZIP 包 · 1.07 GB</a></div>
 </main>
-<div class="bottom"><div class="counter"><span id="number">01</span><span class="line"><i></i></span><small>06</small></div>
+<div class="bottom"><div class="counter"><span id="number">01</span><span class="line"><i></i></span><small>08</small></div>
 <div class="ctrl"><span class="caption" aria-live="polite">深海鲸群</span>
 <button aria-label="上一张游戏画面"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M21 12H3L11 4M3 12L11 20"/></svg></button>
 <button aria-label="下一张游戏画面"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 12H21L13 4M21 12L13 20"/></svg></button>
@@ -82,10 +84,10 @@ main{margin:auto var(--edge) 20px;padding-top:clamp(138px,calc(100svh - 580px),3
 <ol><li><b>打开安装器</b><p>在 Mac 的“下载”文件夹中解压 ZIP，双击“鲸落星海安装器”。</p></li>
 <li><b>安装到桌面</b><p>点“安装到桌面”下载游戏。请预留 3.5 GB 空间。中途关闭后，重新打开安装器可继续下载。</p></li>
 <li><b>开始游戏</b><p>安装完成后，双击桌面上的“鲸落星海”。游戏可离线游玩，按 V 查看操作。</p></li></ol>
-<p class="info">已在 Apple 芯片的 Mac 上实测，Intel 版尚未在实机上验证。安装器和游戏均未通过 Apple 公证，macOS 首次打开时可能会阻止启动。请参阅 <a href="https://support.apple.com/zh-cn/102445" target="_blank" rel="noopener">Apple 安全说明</a>。</p>
-<p class="extras">手动安装时，解压完整 ZIP 包，把“鲸落星海”拖到桌面。　<a href="https://jingluoxinghai.iridescentcycle16.chatgpt.site/whalefall-2.4-universal.zip" rel="noreferrer">备用 ZIP 下载</a></p></section>
+<p class="info">游戏需要 Mac 支持 Metal。已在 Apple 芯片的 Mac 上实测，Intel 版尚未在实机上验证。安装器和游戏均未通过 Apple 公证，macOS 首次打开时可能会阻止启动。请参阅 <a href="https://support.apple.com/zh-cn/102445" target="_blank" rel="noopener">Apple 安全说明</a>。</p>
+<p class="extras">手动安装时，双击打开 DMG 镜像或解压完整 ZIP 包，将“鲸落星海”拖到桌面。　<a href="https://jingluoxinghai.iridescentcycle16.chatgpt.site/whalefall-2.4.1-universal.zip" rel="noreferrer">海外备用 ZIP 下载</a></p></section>
 <script>
-const slides=[...document.querySelectorAll('.scene')],names=['深海鲸群','罗盘引路','海豚伴航','海上花树','生命祭坛','星辰祭坛'];
+const slides=[...document.querySelectorAll('.scene')],names=['深海鲸群','罗盘引路','海豚伴航','海上花树','沉船旧梦','海底鲸骨','生命祭坛','星辰祭坛'];
 let current=0;
 function move(step){
 current=(current+step+slides.length)%slides.length;
