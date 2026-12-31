@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>鲸落星海 · 远海夜航 | Mac 版下载</title>
-<meta name="description" content="从西灯塔出发，循着罗盘的金光，潜入鲸群游过的星海。下载《鲸落星海》Mac 版。">
+<meta name="description" content="划过神树的根系，潜入海底遗迹，用一声号角唤醒鲸群。下载《鲸落星海》Mac 版。">
 <style>
 *{box-sizing:border-box}
 :root{color-scheme:dark;--sand:#f8e2b3;--ink:#071723;--edge:clamp(24px,6vw,112px);--song:"Songti SC","STSong","Noto Serif CJK SC","SimSun",serif}
@@ -18,18 +18,19 @@ header,.bottom{justify-content:space-between;padding:32px var(--edge)}
 .mark{gap:13px;letter-spacing:.23em;font:600 17px var(--song);color:var(--sand)}
 nav{gap:36px;font-size:14px;letter-spacing:.08em}
 nav a:hover,.notes a:hover{color:var(--sand);text-decoration:underline;text-underline-offset:6px}
-main{margin:50px 9vw;width:fit-content;text-shadow:0 2px 18px #03101d80}
+main{margin:clamp(18px,4vh,50px) 9vw;width:fit-content;text-shadow:0 2px 18px #03101d80}
 .en{color:var(--sand);font:12px Georgia,serif;letter-spacing:.28em}
 h1,h2{font-family:var(--song);font-weight:500}
 h1{font-size:clamp(65px,7.1vw,136px);line-height:1.28;letter-spacing:.11em;margin:14px 0 20px}
 .desc{font:clamp(17px,1.38vw,24px)/1.9 var(--song);letter-spacing:.09em;color:#f6f4e9;margin:0 0 42px}
 .btn{justify-content:center;gap:16px;color:#102332;background:linear-gradient(105deg,#f7d99d,#fff1d2);min-height:60px;width:254px;border-radius:5px;letter-spacing:.09em;font-size:18px;font-weight:600;text-shadow:none;box-shadow:0 5px 30px #00102047;transition:transform .2s}
+.alt{display:inline-block;margin-top:9px;color:var(--sand);text-decoration:underline;text-underline-offset:4px;padding:5px 0;font-size:14px}.alt:hover{color:white}
 .btn:hover{transform:translateY(-3px);background:#ffedc7}
 .meta{font-size:13px;color:#d0dbe2;margin:16px 0 0;letter-spacing:.025em}
 .bottom{padding-bottom:40px}
 .counter{font:15px Georgia;gap:12px;letter-spacing:.1em;color:var(--sand)}
 .line{height:1px;width:82px;background:#ffffff45}
-.line i{display:block;width:25%;height:100%;background:var(--sand);transition:width .4s}
+.line i{display:block;width:16.667%;height:100%;background:var(--sand);transition:width .4s}
 .counter small{font-size:13px;color:#c6d3d8}
 .ctrl{gap:12px}.caption{font:17px var(--song);letter-spacing:.16em;margin-right:14px}
 .ctrl button{display:grid;place-items:center;width:46px;height:46px;background:#06131a42;border:1px solid #fff8;border-radius:50%}
@@ -44,7 +45,7 @@ li b{font:600 21px var(--song);letter-spacing:.05em}
 li p,.info{font-size:15px;color:#b8cbd5;line-height:1.9}.info{margin:0;border-top:1px solid #c2d9e123;padding-top:24px;font-size:14px}.info a{color:var(--sand);text-decoration:underline}
 @media(max-width:740px){
 header,.bottom{padding-block:22px}.mark{font-size:15px;gap:9px}.mark svg{width:32px}nav{gap:18px;font-size:13px}
-main{margin:auto var(--edge) 20px;padding-top:30svh}
+main{margin:auto var(--edge) 20px;padding-top:clamp(138px,calc(100svh - 580px),30svh)}
 .scene{height:66%;object-position:64% center}.screen{background:linear-gradient(#02121fd4,transparent 17%,#04152515 30%,var(--ink) 65%)}
 .en{font-size:10px;letter-spacing:.2em}h1{font-size:clamp(49px,14vw,78px);margin:12px 0 16px}
 .desc{font-size:16px;margin-bottom:28px;letter-spacing:.04em}
@@ -56,20 +57,22 @@ main{margin:auto var(--edge) 20px;padding-top:30svh}
 <body>
 <div class="hero" id="top">
 <img class="scene on" src="whales.jpg" alt="发着星光的鲸群在巨树旁游过" fetchpriority="high">
-<img class="scene" src="compass.jpg" alt="夜港里，水手举起金色罗盘">
-<img class="scene" src="voyage.jpg" alt="两只海豚跃出海面，身后拖着蓝色微光">
-<img class="scene" src="bloom.jpg" alt="小船驶向开满繁花的海上巨树">
+<img class="scene" decoding="async" fetchpriority="low" src="compass.jpg" alt="夜港里，水手举起金色罗盘">
+<img class="scene" decoding="async" fetchpriority="low" src="voyage.jpg" alt="两只海豚跃出海面，身后拖着蓝色微光">
+<img class="scene" decoding="async" fetchpriority="low" src="bloom.jpg" alt="小船驶向开满繁花的海上巨树">
+<img class="scene" decoding="async" fetchpriority="low" src="awakening.jpg" alt="三座石柱上，发光的海洋生物拖着金色光尾游向高处">
+<img class="scene" decoding="async" fetchpriority="low" src="orrery.jpg" alt="罗盘归位，金色星图在石盘上亮起">
 <div class="screen"></div>
 <header><div class="mark"><svg width="40" height="40" viewBox="0 0 48 48" fill="none" stroke="currentColor" aria-hidden="true"><circle cx="24" cy="24" r="18"/><circle cx="24" cy="24" r="15" stroke-dasharray="1 3.71"/><path d="M12 12L36 36M12 36L36 12M24 1L28 20L47 24L28 28L24 47L20 28L1 24L20 20Z"/><path d="M24 1V24L28 20ZM47 24H24L28 28ZM24 47V24L20 28ZM1 24H24L20 20Z" fill="currentColor"/></svg>远海夜航</div>
 <nav><a href="#install">安装指南</a></nav></header>
 <main>
 <div class="en">WHERE WHALES BECOME STARS</div>
 <h1>鲸落星海</h1>
-<p class="desc">从西灯塔出发，循着罗盘的金光，<br>潜入鲸群游过的星海。</p>
-<a class="btn" href="https://github.com/michaelPZPZ/jingluoxinghai/releases/download/v2.3/whalefall-2.3-universal.zip" download="鲸落星海-Mac-2.3.zip"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M12 2V16M6 10L12 16L18 10M3 15V20Q3 21 5 21H19Q21 21 21 20V15"/></svg>下载 Mac 版</a>
-<p class="meta">macOS 14 及以上　·　Apple 芯片 / Intel<br>版本 2.3　 /　 ZIP　 /　 961 MB</p>
+<p class="desc">划过神树的根系，潜入海底遗迹，<br>用一声号角唤醒鲸群。</p>
+<a class="btn" href="https://github.com/michaelPZPZ/jingluoxinghai/releases/download/v2.4/whalefall-2.4-universal.zip" download="鲸落星海-Mac-2.4.zip"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" aria-hidden="true"><path d="M12 2V16M6 10L12 16L18 10M3 15V20Q3 21 5 21H19Q21 21 21 20V15"/></svg>下载 Mac 版</a>
+<p class="meta">macOS 14 及以上　·　Apple 芯片 / Intel<br>版本 2.4　 /　 ZIP　 /　 1.04 GB</p>
 </main>
-<div class="bottom"><div class="counter"><span id="number">01</span><span class="line"><i></i></span><small>04</small></div>
+<div class="bottom"><div class="counter"><span id="number">01</span><span class="line"><i></i></span><small>06</small></div>
 <div class="ctrl"><span class="caption" aria-live="polite">深海鲸群</span>
 <button aria-label="上一张游戏画面"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M21 12H3L11 4M3 12L11 20"/></svg></button>
 <button aria-label="下一张游戏画面"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M3 12H21L13 4M21 12L13 20"/></svg></button>
@@ -80,14 +83,14 @@ main{margin:auto var(--edge) 20px;padding-top:30svh}
 <li><b>双击启动</b><p>双击桌面上的游戏图标。游戏全程离线，进入后按 V 查看操作。</p></li></ol>
 <p class="info">Mac 通用版包含 Apple 芯片和 Intel 版本，Intel 版尚未在实机上验证。游戏尚未通过 Apple 公证。首次打开时，macOS 可能阻止启动。请参阅 <a href="https://support.apple.com/zh-cn/102445" target="_blank" rel="noopener">Apple 安全说明</a>。</p></section>
 <script>
-const slides=[...document.querySelectorAll('.scene')],names=['深海鲸群','罗盘引路','海豚伴航','海上花树'];
+const slides=[...document.querySelectorAll('.scene')],names=['深海鲸群','罗盘引路','海豚伴航','海上花树','生命祭坛','星辰祭坛'];
 let current=0;
 function move(step){
 current=(current+step+slides.length)%slides.length;
 slides.forEach((slide,i)=>{slide.classList.toggle('on',i===current);slide.setAttribute('aria-hidden',i!==current)});
 document.querySelector('.caption').textContent=names[current];
 document.querySelector('#number').textContent='0'+(1+current);
-document.querySelector('.line i').style.width=25*(current+1)+'%';
+document.querySelector('.line i').style.width=100*(current+1)/slides.length+'%';
 }
 document.querySelectorAll('.ctrl button').forEach((b,i)=>b.onclick=()=>move(i?1:-1));
 document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')move(1);if(e.key==='ArrowLeft')move(-1)});
